@@ -1,0 +1,285 @@
+// Змінні кольорів та шрифтів
+$bg-page: #181818;
+$bg-header: #111111;
+$bg-subbar: #1f1f1f;
+$text-main: #ffffff;
+$text-muted: #9e9e9e;
+$accent-orange: #e65100;
+$accent-red: #d32f2f;
+$border-color: #2c2c2c;
+
+// Міксин для флекс-вирівнювання
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: $bg-page;
+  color: $text-main;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: $accent-orange;
+  }
+}
+
+.page-wrapper {
+  max-width: 1360px;
+  margin: 0 auto;
+  background-color: $bg-page;
+}
+
+// Шапка
+.header {
+  background-color: $bg-header;
+  border-bottom: 1px solid $border-color;
+
+  &__top-bar {
+    @include flex-between;
+    padding: 4px 24px;
+    font-size: 11px;
+    color: #555555;
+    background-color: #0b0b0b;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  &__main {
+    @include flex-between;
+    padding: 12px 24px;
+    gap: 20px;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 1px;
+
+  &__icon {
+    background-color: $accent-orange;
+    padding: 4px 7px;
+    border-radius: 4px;
+    font-size: 16px;
+  }
+
+  small {
+    display: block;
+    font-size: 9px;
+    color: $text-muted;
+    line-height: 1;
+  }
+}
+
+// Горизонтальне меню на основі ul
+.nav {
+  &__list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 18px;
+  }
+
+  &__link {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    padding: 6px 0;
+
+    &--active,
+    &:hover {
+      color: $accent-orange;
+    }
+  }
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: $text-main;
+  cursor: pointer;
+  font-size: 15px;
+
+  &--play {
+    color: $accent-red;
+  }
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+.auth-link {
+  font-size: 12px;
+  color: $text-muted;
+  margin-left: 6px;
+}
+
+// Секції каталогів
+.catalog {
+  padding: 18px 24px 10px;
+
+  &__header {
+    @include flex-between;
+    margin-bottom: 14px;
+  }
+
+  &__title {
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  &__all-link {
+    font-size: 12px;
+    color: $text-muted;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    .arrow-circle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background-color: #3a3a3a;
+      color: $text-main;
+      font-size: 12px;
+      line-height: 1;
+    }
+  }
+
+  &__grid-wrapper {
+    position: relative;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 14px;
+
+    @media (max-width: 1100px) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @media (max-width: 600px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+}
+
+.slider-arrow {
+  position: absolute;
+  top: 95px;
+  z-index: 2;
+  background: rgba(0, 0, 0, 0.65);
+  border: none;
+  color: $text-muted;
+  font-size: 24px;
+  width: 24px;
+  height: 44px;
+  cursor: pointer;
+
+  &--prev {
+    left: -20px;
+  }
+
+  &--next {
+    right: -20px;
+  }
+
+  &:hover {
+    color: $text-main;
+  }
+}
+
+// Картка мультфільму
+.card {
+  text-align: center;
+
+  &__poster {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background-color: #2a2a2a;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 8px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.04);
+    }
+  }
+
+  &__badge {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(211, 47, 47, 0.92);
+    color: $text-main;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 4px;
+  }
+
+  &__title {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #d4d4d4;
+  }
+}
+
+// Нижня панель (Новини та Кращі коментарі)
+.footer-bar {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  padding: 18px 24px 24px;
+  margin-top: 10px;
+  border-top: 1px solid $border-color;
+
+  &__news {
+    @include flex-between;
+  }
+
+  &__heading {
+    font-size: 16px;
+    font-weight: 700;
+  }
+}

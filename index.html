@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KINO — Найкращі мультфільми та мультсеріали</title>
+  <link rel="stylesheet" href="dist/css/style.min.css">
+</head>
+<body>
+  <div class="page-wrapper">
+    <header class="header">
+      <div class="header__top-bar">
+        <span>Вроді дебора</span>
+        <span>Останнє, що він сказав мені</span>
+        <span>Крик про землю</span>
+        <span>Зимова бегонія</span>
+        <span>Постукай в мої двері</span>
+        <span>Ковчег</span>
+        <span>Титани</span>
+        <span>Пси дощу</span>
+      </div>
+
+      <div class="header__main">
+        <a href="#" class="logo">
+          <span class="logo__icon">🎬</span>
+          <span class="logo__text">KINO<small>CLUB</small></span>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#" class="nav__link">ФІЛЬМИ</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">СЕРІАЛИ</a></li>
+            <li class="nav__item"><a href="#" class="nav__link nav__link--active">МУЛЬТФІЛЬМИ</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">ПІДБІРКИ</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">СПІЛЬНОТА</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">АНОНСИ</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">2023</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">ТОП 100</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__actions">
+          <button type="button" class="icon-btn" title="Випадковий фільм">🏠</button>
+          <button type="button" class="icon-btn" title="Пошук">🔍</button>
+          <button type="button" class="icon-btn icon-btn--play" title="Трейлери">▶</button>
+          <a href="#" class="auth-link">👤 Авторизація</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Основний контент -->
+    <main class="main">
+      <!-- Секція 1: Найкращі мультфільми -->
+      <section class="catalog">
+        <div class="catalog__header">
+          <h2 class="catalog__title">Найкращі мультфільми</h2>
+          <a href="#" class="catalog__all-link">Всі мультфільми <span class="arrow-circle">›</span></a>
+        </div>
+
+        <div class="catalog__grid-wrapper">
+          <button type="button" class="slider-arrow slider-arrow--prev">‹</button>
+          <div class="catalog__grid">
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/fairy.jpg" alt="Моя незграбна фея"></div>
+              <h3 class="card__title"><a href="#">Моя незграбна фея</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/fireheart.jpg" alt="Полум'яне серце"></div>
+              <h3 class="card__title"><a href="#">Полум'яне Серце / Вогняне серце</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/lightyear.jpg" alt="Базз Рятівник"></div>
+              <h3 class="card__title"><a href="#">Базз Рятівник</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/wolfwalkers.jpg" alt="Вовча ватага"></div>
+              <h3 class="card__title"><a href="#">Вовча ватага</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/puss.jpg" alt="Кіт у чоботях 2"></div>
+              <h3 class="card__title"><a href="#">Кіт у чоботях 2: Останнє бажання</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/strangeworld.jpg" alt="Незвичайний світ"></div>
+              <h3 class="card__title"><a href="#">Незвичайний світ</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/tad.jpg" alt="Тед-мандрівник"></div>
+              <h3 class="card__title"><a href="#">Тед-мандрівник: Закляття мумії</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster"><img src="dist/images/hotel.jpg" alt="Монстри на канікулах 4"></div>
+              <h3 class="card__title"><a href="#">Монстри на канікулах 4.</a></h3>
+            </article>
+          </div>
+          <button type="button" class="slider-arrow slider-arrow--next">›</button>
+        </div>
+      </section>
+
+      <section class="catalog">
+        <div class="catalog__header">
+          <h2 class="catalog__title">Мультсеріали</h2>
+          <a href="#" class="catalog__all-link">Всі мультсеріали <span class="arrow-circle">›</span></a>
+        </div>
+
+        <div class="catalog__grid-wrapper">
+          <button type="button" class="slider-arrow slider-arrow--prev">‹</button>
+          <div class="catalog__grid">
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/owlhouse.jpg" alt="Совиний Дім">
+                <span class="card__badge">3 сезон / 1-3 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Совиний Дім</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/murderdrones.jpg" alt="Дрони вбивці">
+                <span class="card__badge">1 сезон / 1 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Дрони вбивці</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/ninjago.jpg" alt="Лего Ніндзяго">
+                <span class="card__badge">15 сезон / 1-13 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Лего Ніндзяго: Майстри Спінжитсу</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/mylittlepony.jpg" alt="My Little Pony">
+                <span class="card__badge">1-3 сезон / 1-10</span>
+              </div>
+              <h3 class="card__title"><a href="#">My Little Pony: Залиш свою</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/southpark.jpg" alt="Південний Парк">
+                <span class="card__badge">26 сезон / 1-6 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Південний Парк</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/familyguy.jpg" alt="Гріфіни">
+                <span class="card__badge">21 сезон / 1-15 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Гріфіни / Сім'янин</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/princesspower.jpg" alt="Сила принцес">
+                <span class="card__badge">1 сезон / 1-14 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Сила принцес</a></h3>
+            </article>
+            <article class="card">
+              <div class="card__poster">
+                <img src="dist/images/dragons.jpg" alt="Дракони">
+                <span class="card__badge">5 сезон / 1-6 серія</span>
+              </div>
+              <h3 class="card__title"><a href="#">Дракони: Дев'ять світів</a></h3>
+            </article>
+          </div>
+          <button type="button" class="slider-arrow slider-arrow--next">›</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-bar">
+      <div class="footer-bar__news">
+        <a href="#" class="footer-bar__heading">Новини</a>
+        <a href="#" class="catalog__all-link">Всі новини <span class="arrow-circle">›</span></a>
+      </div>
+      <div class="footer-bar__comments">
+        <a href="#" class="footer-bar__heading">Кращі коментарі</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
