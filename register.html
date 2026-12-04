@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Реєстрація користувача — Мій особистий блог</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #222222;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #c577bc;
+      border-bottom: 2px solid #720c80;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #111111;
+    }
+
+    .site-title {
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.2;
+    }
+
+    .site-author {
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #111111;
+      text-decoration: none;
+      font-size: 13px;
+      margin-left: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 30px 15px;
+    }
+
+    .register-box {
+      width: 100%;
+      max-width: 340px;
+      border: 1px solid #cccccc;
+      background-color: #ffffff;
+    }
+
+    .register-header {
+      background-color: #d874b4;
+      color: #ffffff;
+      text-align: center;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+
+    .register-form {
+      padding: 14px 16px 16px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 11px;
+      margin-bottom: 4px;
+      color: #222222;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="password"],
+    .form-group select {
+      width: 100%;
+      padding: 7px 8px;
+      border: 1px solid #cccccc;
+      border-radius: 2px;
+      font-size: 13px;
+      background-color: #ffffff;
+    }
+
+    .form-actions {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 10px;
+    }
+
+    .form-actions button {
+      padding: 5px 10px;
+      font-size: 12px;
+      background-color: #efefef;
+      border: 1px solid #888888;
+      border-radius: 2px;
+      cursor: pointer;
+    }
+
+    .form-actions button:hover {
+      background-color: #e2e2e2;
+    }
+
+
+    footer {
+      background-color: #2c3539;
+      color: #dcdcdc;
+      text-align: center;
+      padding: 14px 10px;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="site-title">Мій особистий блог</div>
+      <div class="site-author">Анастасія Шестакова</div>
+    </div>
+    <nav>
+      <a >Вхід</a>
+      <a href="register.html">Реєстрація</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="register-box">
+      <div class="register-header">Реєстрація користувача</div>
+      <form class="register-form" action="#" method="post">
+        <div class="form-group">
+          <label for="lastname">Прізвище</label>
+          <input type="text" id="lastname" name="lastname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="firstname">Ім'я</label>
+          <input type="text" id="firstname" name="firstname" required>
+        </div>
+
+        <div class="form-group">
+          <label for="login">Логін</label>
+          <input type="text" id="login" name="login" required>
+        </div>
+
+        <div class="form-group">
+          <label for="group">Навчальна група</label>
+          <select id="group" name="group">
+            <option value="281" selected>281</option>
+            <option value="282">282</option>
+            <option value="283">283</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Пароль</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password_confirm">Підтвердження паролю</label>
+          <input type="password" id="password_confirm" name="password_confirm" required>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit">Зареєструватись</button>
+        </div>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    &copy; Всі права захищені.
+  </footer>
+</body>
+</html>
